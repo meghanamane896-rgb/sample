@@ -1,0 +1,1 @@
+SELECT 'Hello, welcome to GitHub and Jira!' AS greeting;
